@@ -1,6 +1,6 @@
 # Git Learn By Doing Level 10
 
-Save A Project 
+Save a city from a nuclear strike
 
 ## TASK
 
